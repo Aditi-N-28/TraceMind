@@ -1,2 +1,3 @@
 # TraceMind
-Automated Critical Path Extraction and Latency Attribution in Asynchronous Event-Driven Microservices.  (Capstone Project)
+
+TraceMind is a capstone project focused on automated critical path extraction and latency attribution in asynchronous event-driven microservices.
